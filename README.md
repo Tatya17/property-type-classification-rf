@@ -2,7 +2,7 @@
 
 Proyek klasifikasi multikelas untuk mengidentifikasi faktor-faktor utama yang memengaruhi penentuan tipe properti (*Type of Property*) menggunakan algoritma **Random Forest**, teknik penanganan *imbalanced data*, serta analisis *Feature Importance* berbasis **One-vs-Rest**.
 
-Proyek ini disusun untuk memenuhi tugas mata kuliah **Kecerdasan Artificial** — Program Studi S1 Sains Data (Angkatan 2024), Universitas Negeri Surabaya.
+Proyek ini disusun untuk memenuhi tugas mata kuliah **Kecerdasan Artificial** Program Studi S1 Sains Data (Angkatan 2024), Universitas Negeri Surabaya.
 
 ---
 
@@ -35,7 +35,7 @@ Dataset properti memiliki karakteristik fitur campuran (numerik dan fasilitas/am
 
 ## Teknologi yang Digunakan
 
-* **Bahasa Pemrograman:** Python 3.x
+* **Bahasa Pemrograman:** Python
 * **Manipulasi Data:** `pandas`, `numpy`, `re`
 * **Machine Learning & Preprocessing:** `scikit-learn` (`RandomForestClassifier`, `OneVsRestClassifier`, `ColumnTransformer`, `OneHotEncoder`, `LabelEncoder`)
 * **Penanganan Imbalanced Data:** `imbalanced-learn` (`RandomOverSampler`, `BalancedRandomForestClassifier`)
@@ -48,5 +48,5 @@ Dataset properti memiliki karakteristik fitur campuran (numerik dan fasilitas/am
 ```text
 property-type-classification-rf/
 ├── analisis_klasifikasi_properti.ipynb   # Notebook utama eksperimen dan visualisasi
-├── properties.csv                        # Dataset mentah properti (opsional / sesuai ukuran file)
+├── properties.csv                        # Dataset mentah properti
 └── README.md                             # Dokumentasi proyek
